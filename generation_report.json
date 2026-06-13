@@ -1,0 +1,34 @@
+{
+  "project_name": "two_sum",
+  "project_directory": "workspace\\two_sum",
+  "generated_at": "2026-06-13T16:53:46.098705",
+  "total_files_written": 3,
+  "total_files_failed": 0,
+  "files": [
+    {
+      "filename": "two_sum.c",
+      "full_path": "workspace\\two_sum\\two_sum.c",
+      "size_bytes": 243,
+      "line_count": 11,
+      "status": "success",
+      "written_at": "2026-06-13T16:53:46.028210"
+    },
+    {
+      "filename": "Makefile",
+      "full_path": "workspace\\two_sum\\Makefile",
+      "size_bytes": 230,
+      "line_count": 10,
+      "status": "success",
+      "written_at": "2026-06-13T16:53:46.039811"
+    },
+    {
+      "filename": "README.md",
+      "full_path": "workspace\\two_sum\\README.md",
+      "size_bytes": 56,
+      "line_count": 4,
+      "status": "success",
+      "written_at": "2026-06-13T16:53:46.087090"
+    }
+  ],
+  "failures": []
+}
